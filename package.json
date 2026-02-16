@@ -25,8 +25,8 @@
     "inspector": "npx @modelcontextprotocol/inspector build/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.3",
-    "axios": "^1.10.0",
+    "@modelcontextprotocol/sdk": "^1.21.0",
+    "axios": "^1.13.5",
     "gray-matter": "^4.0.3"
   },
   "devDependencies": {
